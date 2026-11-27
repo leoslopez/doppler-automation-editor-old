@@ -112,28 +112,23 @@
       };
 
       scope.onProductStoreTimePassedChange = function (option) {
-        var newComponent = option.value;
-        var newComponentLabel = option.label;
+        var oldValue = scope.selectedComponent.eventIntervalMinutes;
 
         scope.selectedComponent.setData({
-          eventIntervalMinutes: option.value,
-          eventIntervalMinutesLabel: $translate.instant('automation_editor.sidebar.abandoned_cart.drop_down_time_options.option' + option.value)
+          eventIntervalMinutes: option.value
         });
 
         changesManager.add({
           type: CHANGE_TYPE.PROPERTY,
           uid: scope.selectedComponent.uid,
           key: 'eventIntervalMinutes',
-          oldValue: scope.selectedComponent.eventIntervalMinutes,
-          newValue: newComponent
-        });
-
-        changesManager.add({
-          type: CHANGE_TYPE.PROPERTY,
-          uid: scope.selectedComponent.uid,
-          key: 'eventIntervalMinutesLabel',
-          oldValue: scope.selectedComponent.eventIntervalMinutesLabel,
-          newValue: newComponentLabel
+          oldValue: oldValue,
+          newValue: option.value,
+          callback: function (uid, value) {
+            automation.getComponentByUid(uid).setData({
+              eventIntervalMinutes: value
+            });
+          }
         });
       };
 
