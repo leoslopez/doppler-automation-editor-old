@@ -857,6 +857,10 @@ export const automation_es_translations = {
         },
         "drop_down_time_options": {
           "option0": "24 horas",
+          "option60": "1 hora",
+          "option180": "3 horas",
+          "option360": "6 horas",
+          "option720": "12 horas",
           "option1440": "24 horas",
           "option2880": "48 horas",
           "option4320": "72 horas"

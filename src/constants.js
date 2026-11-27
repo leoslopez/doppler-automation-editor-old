@@ -397,8 +397,11 @@ var IntegrationErrorCodes = {
 
 var dynamicContentHours = {
   ZERO_HOURS: 0,
+  ONE_HOUR: 60,
   TWO_HOURS: 120,
+  THREE_HOURS: 180,
   SIX_HOURS: 360,
+  TWELVE_HOURS: 720,
   TWENTYFOUR_HOURS: 1440,
   FORTYEIGHT_HOURS: 2880,
   SEVENTYTWO_HOURS: 4320,

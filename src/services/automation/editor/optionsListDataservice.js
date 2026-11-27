@@ -114,6 +114,18 @@
     }];
 
     var visitedProductsTimeOptions = [{
+      label: $translate.instant('automation_editor.sidebar.visited_products.drop_down_time_options.option60'),
+      value: DYNAMIC_CONTENT_HOURS.ONE_HOUR
+    }, {
+      label: $translate.instant('automation_editor.sidebar.visited_products.drop_down_time_options.option180'),
+      value: DYNAMIC_CONTENT_HOURS.THREE_HOURS
+    }, {
+      label: $translate.instant('automation_editor.sidebar.visited_products.drop_down_time_options.option360'),
+      value: DYNAMIC_CONTENT_HOURS.SIX_HOURS
+    }, {
+      label: $translate.instant('automation_editor.sidebar.visited_products.drop_down_time_options.option720'),
+      value: DYNAMIC_CONTENT_HOURS.TWELVE_HOURS
+    }, {
       label: $translate.instant('automation_editor.sidebar.visited_products.drop_down_time_options.option1440'),
       value: DYNAMIC_CONTENT_HOURS.TWENTYFOUR_HOURS
     }, {
