@@ -83,6 +83,7 @@
     "build-n-start": "npm run build && npm run build2 && npm run start",
     "pretest": "npm install",
     "test": "",
+    "test:dynamic-content": "jest --config jest.dynamic-content.config.js --runInBand",
     "test-single-run": "npm test -- --single-run",
     "preupdate-webdriver": "npm install",
     "//": "Do not install the Firefox driver to work around https://github.com/angular/webdriver-manager/issues/303.",

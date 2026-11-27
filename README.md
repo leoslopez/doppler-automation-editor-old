@@ -1,5 +1,12 @@
 # `Doppler Automation Editor` — MFE build
 
+## Dynamic content delay tests
+
+Run `npm run test:dynamic-content` to verify sending delay options, HTTP payloads,
+model reloads, translations, and undo/redo for dynamic content automations.
+The suite uses AngularJS, Angular Translate, and the existing editor models and
+services with mocked HTTP responses; it does not require a running Doppler backend.
+
 ## CDN cleanup during deployment
 
 The Jenkins publishing pipeline runs a CDN cleanup after uploading mutable packages such as `main`,
